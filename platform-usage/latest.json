@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-11-29T20:38:40.569Z",
+  "collectedAt": "2026-11-30T08:36:21.529Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 17803,
-    "quotaUsedMinutes": 17478,
-    "privateRepoMinutes": 17478,
-    "publicRepoMinutes": 325,
+    "usedMinutes": 17817,
+    "quotaUsedMinutes": 17488,
+    "privateRepoMinutes": 17488,
+    "publicRepoMinutes": 329,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 17803,
+    "repositoryMinutesTotal": 17817,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,19 +23,19 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 16991
+      "minutes": 17000
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 487
+      "minutes": 488
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 324
+      "minutes": 328
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-cyber",
@@ -82,11 +82,11 @@
   ],
   "project": {
     "workers": {
-      "requestsToday": 22,
+      "requestsToday": 1,
       "errorsToday": 0
     },
     "d1": {
-      "rowsReadToday": 3032,
+      "rowsReadToday": 561,
       "rowsWrittenToday": 4,
       "storageBytes": 454656
     },
@@ -96,18 +96,18 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 812,
-      "quotaUsedMinutes": 487
+      "usedMinutes": 817,
+      "quotaUsedMinutes": 488
     }
   },
   "workers": {
-    "requestsToday": 82,
+    "requestsToday": 31,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 3032,
+    "rowsReadToday": 561,
     "rowsReadLimit": 5000000,
     "rowsWrittenToday": 4,
     "rowsWrittenLimit": 100000,
@@ -116,7 +116,7 @@
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 140988478,
+    "storageBytes": 141008641,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
