@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-11-30T08:36:21.529Z",
+  "collectedAt": "2026-12-01T02:24:28.950Z",
   "exact": true,
   "repositoriesComplete": true,
   "repositories": [
@@ -9,25 +9,7 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 17000
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-system",
-      "private": true,
-      "archived": false,
-      "minutes": 488
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-production",
-      "private": false,
-      "archived": false,
-      "minutes": 328
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-cyber",
-      "private": false,
-      "archived": false,
-      "minutes": 1
+      "minutes": 0
     },
     {
       "repository": "mutsumam-web/hachi-ai",
@@ -50,6 +32,24 @@
     {
       "repository": "mutsumam-web/register",
       "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-cyber",
+      "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-production",
+      "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-system",
+      "private": true,
       "archived": false,
       "minutes": 0
     },
