@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-01T02:24:28.950Z",
+  "collectedAt": "2026-12-02T02:51:20.743Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 0,
-    "quotaUsedMinutes": 0,
-    "privateRepoMinutes": 0,
-    "publicRepoMinutes": 0,
+    "usedMinutes": 7,
+    "quotaUsedMinutes": 3,
+    "privateRepoMinutes": 3,
+    "publicRepoMinutes": 4,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 0,
+    "repositoryMinutesTotal": 7,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -20,10 +20,22 @@
   },
   "repositories": [
     {
+      "repository": "mutsumam-web/sakuhin-vote-production",
+      "private": false,
+      "archived": false,
+      "minutes": 4
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-system",
+      "private": true,
+      "archived": false,
+      "minutes": 2
+    },
+    {
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 0
+      "minutes": 1
     },
     {
       "repository": "mutsumam-web/hachi-ai",
@@ -56,18 +68,6 @@
       "minutes": 0
     },
     {
-      "repository": "mutsumam-web/sakuhin-vote-production",
-      "private": false,
-      "archived": false,
-      "minutes": 0
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-system",
-      "private": true,
-      "archived": false,
-      "minutes": 0
-    },
-    {
       "repository": "mutsumam-web/soyukai-site",
       "private": true,
       "archived": false,
@@ -96,18 +96,18 @@
       "classBOperations": 0
     },
     "githubActions": {
-      "usedMinutes": 0,
-      "quotaUsedMinutes": 0
+      "usedMinutes": 6,
+      "quotaUsedMinutes": 2
     }
   },
   "workers": {
-    "requestsToday": 11,
+    "requestsToday": 6,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 1,
+    "rowsReadToday": 0,
     "rowsReadLimit": 5000000,
     "rowsWrittenToday": 0,
     "rowsWrittenLimit": 100000,
@@ -116,10 +116,10 @@
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141039223,
+    "storageBytes": 141079186,
     "storageLimitBytes": 10737418240,
-    "classAOperations": 20,
-    "classBOperations": 41,
+    "classAOperations": 197,
+    "classBOperations": 325,
     "classALimit": 1000000,
     "classBLimit": 10000000,
     "scope": "account_exact"
