@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-04T07:59:38.618Z",
+  "collectedAt": "2026-12-04T20:56:34.073Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 21,
-    "quotaUsedMinutes": 9,
-    "privateRepoMinutes": 9,
-    "publicRepoMinutes": 12,
+    "usedMinutes": 27,
+    "quotaUsedMinutes": 11,
+    "privateRepoMinutes": 11,
+    "publicRepoMinutes": 16,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 21,
+    "repositoryMinutesTotal": 27,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,19 +23,19 @@
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 12
+      "minutes": 16
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 6
+      "minutes": 7
     },
     {
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 3
+      "minutes": 4
     },
     {
       "repository": "mutsumam-web/hachi-ai",
@@ -96,12 +96,12 @@
       "classBOperations": 0
     },
     "githubActions": {
-      "usedMinutes": 18,
-      "quotaUsedMinutes": 6
+      "usedMinutes": 23,
+      "quotaUsedMinutes": 7
     }
   },
   "workers": {
-    "requestsToday": 16,
+    "requestsToday": 64,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
@@ -116,10 +116,10 @@
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141170530,
+    "storageBytes": 141192328,
     "storageLimitBytes": 10737418240,
-    "classAOperations": 581,
-    "classBOperations": 984,
+    "classAOperations": 654,
+    "classBOperations": 1170,
     "classALimit": 1000000,
     "classBLimit": 10000000,
     "scope": "account_exact"
