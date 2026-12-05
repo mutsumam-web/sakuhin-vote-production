@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-05T07:57:19.917Z",
+  "collectedAt": "2026-12-05T20:37:41.116Z",
   "exact": true,
   "repositoriesComplete": true,
   "repositories": [
@@ -9,19 +9,25 @@
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 20
+      "minutes": 24
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 8
+      "minutes": 10
+    },
+    {
+      "repository": "mutsumam-web/aims-owner-eur-research",
+      "private": true,
+      "archived": false,
+      "minutes": 7
     },
     {
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 5
+      "minutes": 6
     },
     {
       "repository": "mutsumam-web/hachi-ai",
