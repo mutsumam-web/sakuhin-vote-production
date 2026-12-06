@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-06T07:43:33.199Z",
+  "collectedAt": "2026-12-06T20:38:53.180Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 703,
-    "quotaUsedMinutes": 675,
-    "privateRepoMinutes": 675,
-    "publicRepoMinutes": 28,
+    "usedMinutes": 715,
+    "quotaUsedMinutes": 683,
+    "privateRepoMinutes": 683,
+    "publicRepoMinutes": 32,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 703,
+    "repositoryMinutesTotal": 715,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,19 +23,19 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 657
+      "minutes": 658
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 28
+      "minutes": 32
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 11
+      "minutes": 13
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -47,7 +47,7 @@
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 0
+      "minutes": 5
     },
     {
       "repository": "mutsumam-web/hachi-ai",
@@ -108,30 +108,30 @@
       "classBOperations": 0
     },
     "githubActions": {
-      "usedMinutes": 39,
-      "quotaUsedMinutes": 11
+      "usedMinutes": 45,
+      "quotaUsedMinutes": 13
     }
   },
   "workers": {
-    "requestsToday": 158,
+    "requestsToday": 285,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 561,
+    "rowsReadToday": 570,
     "rowsReadLimit": 5000000,
-    "rowsWrittenToday": 4,
+    "rowsWrittenToday": 7,
     "rowsWrittenLimit": 100000,
     "storageBytes": 942080,
     "storageLimitBytes": 5368709120,
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141249418,
+    "storageBytes": 141271216,
     "storageLimitBytes": 10737418240,
-    "classAOperations": 860,
-    "classBOperations": 1661,
+    "classAOperations": 939,
+    "classBOperations": 1856,
     "classALimit": 1000000,
     "classBLimit": 10000000,
     "scope": "account_exact"
