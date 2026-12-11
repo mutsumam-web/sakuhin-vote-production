@@ -1,60 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "updatedAt": "2026-12-10T22:57:57.928Z",
+  "updatedAt": "2026-12-11T15:17:35.190Z",
   "points": [
-    {
-      "at": "2026-11-10T07:26:38.745Z",
-      "workers": {
-        "requestsToday": 486,
-        "errorsToday": 0,
-        "limitRequests": 100000,
-        "scope": "account_exact"
-      },
-      "d1": {
-        "rowsReadToday": 53627,
-        "rowsReadLimit": 5000000,
-        "rowsWrittenToday": 1054,
-        "rowsWrittenLimit": 100000,
-        "storageBytes": 942080,
-        "storageLimitBytes": 5368709120,
-        "scope": "account_exact"
-      },
-      "r2": {
-        "storageBytes": 135346542,
-        "storageLimitBytes": 10737418240,
-        "classAOperations": 2,
-        "classBOperations": 1237,
-        "classALimit": 1000000,
-        "classBLimit": 10000000,
-        "scope": "account_exact"
-      },
-      "githubActions": {
-        "quotaUsedMinutes": 249,
-        "usedMinutes": 364,
-        "limitMinutes": 2000
-      },
-      "project": {
-        "workers": {
-          "requestsToday": 486,
-          "errorsToday": 0
-        },
-        "d1": {
-          "rowsReadToday": 53627,
-          "rowsWrittenToday": 1054,
-          "storageBytes": 454656
-        },
-        "r2": {
-          "storageBytes": 109567197,
-          "classAOperations": 0,
-          "classBOperations": 1199
-        },
-        "githubActions": {
-          "usedMinutes": 361,
-          "quotaUsedMinutes": 249
-        }
-      }
-    },
     {
       "at": "2026-11-10T19:49:15.557Z",
       "workers": {
@@ -2964,6 +2912,58 @@
         "githubActions": {
           "usedMinutes": 79,
           "quotaUsedMinutes": 23
+        }
+      }
+    },
+    {
+      "at": "2026-12-11T15:17:35.190Z",
+      "workers": {
+        "requestsToday": 204,
+        "errorsToday": 0,
+        "limitRequests": 100000,
+        "scope": "account_exact"
+      },
+      "d1": {
+        "rowsReadToday": 561,
+        "rowsReadLimit": 5000000,
+        "rowsWrittenToday": 4,
+        "rowsWrittenLimit": 100000,
+        "storageBytes": 942080,
+        "storageLimitBytes": 5368709120,
+        "scope": "account_exact"
+      },
+      "r2": {
+        "storageBytes": 141780709,
+        "storageLimitBytes": 10737418240,
+        "classAOperations": null,
+        "classBOperations": null,
+        "classALimit": 1000000,
+        "classBLimit": 10000000,
+        "scope": "account_exact"
+      },
+      "githubActions": {
+        "quotaUsedMinutes": 808,
+        "usedMinutes": 868,
+        "limitMinutes": 2000
+      },
+      "project": {
+        "workers": {
+          "requestsToday": 1,
+          "errorsToday": 0
+        },
+        "d1": {
+          "rowsReadToday": 561,
+          "rowsWrittenToday": 4,
+          "storageBytes": 454656
+        },
+        "r2": {
+          "storageBytes": 109567197,
+          "classAOperations": null,
+          "classBOperations": null
+        },
+        "githubActions": {
+          "usedMinutes": 84,
+          "quotaUsedMinutes": 24
         }
       }
     }
