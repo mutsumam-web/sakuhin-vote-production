@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-16T08:39:43.813Z",
+  "collectedAt": "2026-12-16T21:10:21.025Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 961,
-    "quotaUsedMinutes": 866,
-    "privateRepoMinutes": 866,
-    "publicRepoMinutes": 89,
+    "usedMinutes": 975,
+    "quotaUsedMinutes": 882,
+    "privateRepoMinutes": 882,
+    "publicRepoMinutes": 93,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 955,
-    "reconciliationDelta": 6,
+    "repositoryMinutesTotal": 975,
+    "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
     "plan": "free",
@@ -23,13 +23,13 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 704
+      "minutes": 718
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 89
+      "minutes": 93
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -47,7 +47,7 @@
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 35
+      "minutes": 37
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
@@ -114,12 +114,12 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 124,
-      "quotaUsedMinutes": 35
+      "usedMinutes": 130,
+      "quotaUsedMinutes": 37
     }
   },
   "workers": {
-    "requestsToday": 46,
+    "requestsToday": 106,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
@@ -134,7 +134,7 @@
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141972650,
+    "storageBytes": 141994616,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
