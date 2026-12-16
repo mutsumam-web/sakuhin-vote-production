@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-15T14:03:29.954Z",
+  "collectedAt": "2026-12-16T08:39:43.813Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 930,
-    "quotaUsedMinutes": 845,
-    "privateRepoMinutes": 845,
-    "publicRepoMinutes": 85,
+    "usedMinutes": 961,
+    "quotaUsedMinutes": 866,
+    "privateRepoMinutes": 866,
+    "publicRepoMinutes": 89,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 930,
-    "reconciliationDelta": 0,
+    "repositoryMinutesTotal": 955,
+    "reconciliationDelta": 6,
     "limitMinutes": 2000,
     "scope": "account_exact",
     "plan": "free",
@@ -23,13 +23,13 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 685
+      "minutes": 704
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 85
+      "minutes": 89
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -47,7 +47,7 @@
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 33
+      "minutes": 35
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
@@ -100,12 +100,12 @@
   ],
   "project": {
     "workers": {
-      "requestsToday": 0,
+      "requestsToday": 1,
       "errorsToday": 0
     },
     "d1": {
-      "rowsReadToday": 0,
-      "rowsWrittenToday": 0,
+      "rowsReadToday": 561,
+      "rowsWrittenToday": 4,
       "storageBytes": 454656
     },
     "r2": {
@@ -114,27 +114,27 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 118,
-      "quotaUsedMinutes": 33
+      "usedMinutes": 124,
+      "quotaUsedMinutes": 35
     }
   },
   "workers": {
-    "requestsToday": 58,
+    "requestsToday": 46,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 0,
+    "rowsReadToday": 678,
     "rowsReadLimit": 5000000,
-    "rowsWrittenToday": 0,
+    "rowsWrittenToday": 25,
     "rowsWrittenLimit": 100000,
-    "storageBytes": 942080,
+    "storageBytes": 958464,
     "storageLimitBytes": 5368709120,
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141941793,
+    "storageBytes": 141972650,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
