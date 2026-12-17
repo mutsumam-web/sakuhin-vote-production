@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-17T06:01:02.680Z",
+  "collectedAt": "2026-12-17T13:19:35.711Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 1017,
-    "quotaUsedMinutes": 920,
-    "privateRepoMinutes": 920,
-    "publicRepoMinutes": 97,
+    "usedMinutes": 1044,
+    "quotaUsedMinutes": 943,
+    "privateRepoMinutes": 943,
+    "publicRepoMinutes": 101,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 1017,
+    "repositoryMinutesTotal": 1044,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,13 +23,13 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 754
+      "minutes": 773
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 97
+      "minutes": 101
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -41,13 +41,13 @@
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 56
+      "minutes": 57
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 38
+      "minutes": 41
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
@@ -114,12 +114,12 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 135,
-      "quotaUsedMinutes": 38
+      "usedMinutes": 142,
+      "quotaUsedMinutes": 41
     }
   },
   "workers": {
-    "requestsToday": 14,
+    "requestsToday": 44,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
@@ -134,7 +134,7 @@
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 142009783,
+    "storageBytes": 142021812,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
@@ -143,6 +143,6 @@
     "scope": "account_exact"
   },
   "errors": [
-    "r2_unclassified_operations:10:getbucketnotificationconfiguration"
+    "r2_unclassified_operations:13:getbucketsippyconfiguration,getbucketnotificationconfiguration"
   ]
 }
