@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-17T13:19:35.711Z",
+  "collectedAt": "2026-12-17T22:12:13.650Z",
   "exact": true,
   "repositoriesComplete": true,
   "repositories": [
@@ -9,13 +9,19 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 773
+      "minutes": 919
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 101
+      "minutes": 105
+    },
+    {
+      "repository": "mutsumam-web/aims-live-stage-a-release",
+      "private": true,
+      "archived": false,
+      "minutes": 100
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -24,16 +30,10 @@
       "minutes": 72
     },
     {
-      "repository": "mutsumam-web/aims-live-stage-a-release",
-      "private": true,
-      "archived": false,
-      "minutes": 57
-    },
-    {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 41
+      "minutes": 42
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
