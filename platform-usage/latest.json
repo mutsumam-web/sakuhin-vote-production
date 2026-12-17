@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-16T21:10:21.025Z",
+  "collectedAt": "2026-12-17T06:01:02.680Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 975,
-    "quotaUsedMinutes": 882,
-    "privateRepoMinutes": 882,
-    "publicRepoMinutes": 93,
+    "usedMinutes": 1017,
+    "quotaUsedMinutes": 920,
+    "privateRepoMinutes": 920,
+    "publicRepoMinutes": 97,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 975,
+    "repositoryMinutesTotal": 1017,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,13 +23,13 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 718
+      "minutes": 754
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 93
+      "minutes": 97
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -41,13 +41,13 @@
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 55
+      "minutes": 56
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 37
+      "minutes": 38
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
@@ -100,12 +100,12 @@
   ],
   "project": {
     "workers": {
-      "requestsToday": 1,
+      "requestsToday": 0,
       "errorsToday": 0
     },
     "d1": {
-      "rowsReadToday": 561,
-      "rowsWrittenToday": 4,
+      "rowsReadToday": 0,
+      "rowsWrittenToday": 0,
       "storageBytes": 454656
     },
     "r2": {
@@ -114,27 +114,27 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 130,
-      "quotaUsedMinutes": 37
+      "usedMinutes": 135,
+      "quotaUsedMinutes": 38
     }
   },
   "workers": {
-    "requestsToday": 106,
+    "requestsToday": 14,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 678,
+    "rowsReadToday": 0,
     "rowsReadLimit": 5000000,
-    "rowsWrittenToday": 25,
+    "rowsWrittenToday": 0,
     "rowsWrittenLimit": 100000,
     "storageBytes": 958464,
     "storageLimitBytes": 5368709120,
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 141994616,
+    "storageBytes": 142009783,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
@@ -143,6 +143,6 @@
     "scope": "account_exact"
   },
   "errors": [
-    "r2_unclassified_operations:13:getbucketsippyconfiguration,getbucketnotificationconfiguration"
+    "r2_unclassified_operations:10:getbucketnotificationconfiguration"
   ]
 }
