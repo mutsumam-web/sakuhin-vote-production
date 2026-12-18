@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-17T22:12:13.650Z",
+  "collectedAt": "2026-12-18T05:30:57.306Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 1238,
-    "quotaUsedMinutes": 1133,
-    "privateRepoMinutes": 1133,
-    "publicRepoMinutes": 105,
+    "usedMinutes": 1280,
+    "quotaUsedMinutes": 1172,
+    "privateRepoMinutes": 1172,
+    "publicRepoMinutes": 108,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 1238,
+    "repositoryMinutesTotal": 1280,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,19 +23,19 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 919
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-production",
-      "private": false,
-      "archived": false,
-      "minutes": 105
+      "minutes": 920
     },
     {
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 100
+      "minutes": 137
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-production",
+      "private": false,
+      "archived": false,
+      "minutes": 108
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -47,7 +47,7 @@
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 42
+      "minutes": 43
     },
     {
       "repository": "mutsumam-web/aims-live-observation-ledger",
@@ -100,12 +100,12 @@
   ],
   "project": {
     "workers": {
-      "requestsToday": 1,
+      "requestsToday": 0,
       "errorsToday": 0
     },
     "d1": {
-      "rowsReadToday": 561,
-      "rowsWrittenToday": 4,
+      "rowsReadToday": 0,
+      "rowsWrittenToday": 0,
       "storageBytes": 454656
     },
     "r2": {
@@ -114,27 +114,27 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 147,
-      "quotaUsedMinutes": 42
+      "usedMinutes": 151,
+      "quotaUsedMinutes": 43
     }
   },
   "workers": {
-    "requestsToday": 133,
+    "requestsToday": 34,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 561,
+    "rowsReadToday": 0,
     "rowsReadLimit": 5000000,
-    "rowsWrittenToday": 4,
+    "rowsWrittenToday": 0,
     "rowsWrittenLimit": 100000,
     "storageBytes": 958464,
     "storageLimitBytes": 5368709120,
     "scope": "account_exact"
   },
   "r2": {
-    "storageBytes": 142036979,
+    "storageBytes": 142049008,
     "storageLimitBytes": 10737418240,
     "classAOperations": null,
     "classBOperations": null,
