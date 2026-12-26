@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-26T13:19:40.386Z",
+  "collectedAt": "2026-12-26T21:57:56.509Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 1423,
-    "quotaUsedMinutes": 1249,
-    "privateRepoMinutes": 1249,
-    "publicRepoMinutes": 174,
+    "usedMinutes": 1428,
+    "quotaUsedMinutes": 1251,
+    "privateRepoMinutes": 1251,
+    "publicRepoMinutes": 177,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 1423,
+    "repositoryMinutesTotal": 1428,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,13 +23,13 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 942
+      "minutes": 943
     },
     {
       "repository": "mutsumam-web/sakuhin-vote-production",
       "private": false,
       "archived": false,
-      "minutes": 174
+      "minutes": 177
     },
     {
       "repository": "mutsumam-web/aims-live-stage-a-release",
@@ -41,7 +41,7 @@
       "repository": "mutsumam-web/sakuhin-vote-system",
       "private": true,
       "archived": false,
-      "minutes": 74
+      "minutes": 75
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
@@ -114,12 +114,12 @@
       "classBOperations": null
     },
     "githubActions": {
-      "usedMinutes": 248,
-      "quotaUsedMinutes": 74
+      "usedMinutes": 252,
+      "quotaUsedMinutes": 75
     }
   },
   "workers": {
-    "requestsToday": 33,
+    "requestsToday": 49,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
