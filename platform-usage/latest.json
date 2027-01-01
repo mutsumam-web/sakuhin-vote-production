@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-31T19:56:22.910Z",
+  "collectedAt": "2027-01-01T07:06:24.959Z",
   "githubActions": {
     "status": "ok",
     "exact": true,
-    "usedMinutes": 1543,
-    "quotaUsedMinutes": 1333,
-    "privateRepoMinutes": 1333,
-    "publicRepoMinutes": 210,
+    "usedMinutes": 0,
+    "quotaUsedMinutes": 0,
+    "privateRepoMinutes": 0,
+    "publicRepoMinutes": 0,
     "unknownVisibilityMinutes": 0,
     "repositoryMetadataComplete": true,
-    "repositoryMinutesTotal": 1543,
+    "repositoryMinutesTotal": 0,
     "reconciliationDelta": 0,
     "limitMinutes": 2000,
     "scope": "account_exact",
@@ -23,34 +23,22 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 1003
+      "minutes": 0
     },
     {
-      "repository": "mutsumam-web/sakuhin-vote-production",
-      "private": false,
+      "repository": "mutsumam-web/aims-live-observation-ledger",
+      "private": true,
       "archived": false,
-      "minutes": 210
+      "minutes": 0
     },
     {
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 167
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-system",
-      "private": true,
-      "archived": false,
-      "minutes": 91
+      "minutes": 0
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
-      "private": true,
-      "archived": false,
-      "minutes": 72
-    },
-    {
-      "repository": "mutsumam-web/aims-live-observation-ledger",
       "private": true,
       "archived": false,
       "minutes": 0
@@ -86,6 +74,18 @@
       "minutes": 0
     },
     {
+      "repository": "mutsumam-web/sakuhin-vote-production",
+      "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-system",
+      "private": true,
+      "archived": false,
+      "minutes": 0
+    },
+    {
       "repository": "mutsumam-web/soyukai-site",
       "private": true,
       "archived": false,
@@ -100,34 +100,34 @@
   ],
   "project": {
     "workers": {
-      "requestsToday": 1,
+      "requestsToday": 0,
       "errorsToday": 0
     },
     "d1": {
-      "rowsReadToday": 561,
-      "rowsWrittenToday": 4,
+      "rowsReadToday": 0,
+      "rowsWrittenToday": 0,
       "storageBytes": 454656
     },
     "r2": {
       "storageBytes": 109567197,
-      "classAOperations": null,
-      "classBOperations": null
+      "classAOperations": 0,
+      "classBOperations": 0
     },
     "githubActions": {
-      "usedMinutes": 301,
-      "quotaUsedMinutes": 91
+      "usedMinutes": 0,
+      "quotaUsedMinutes": 0
     }
   },
   "workers": {
-    "requestsToday": 46,
+    "requestsToday": 15,
     "errorsToday": 0,
     "limitRequests": 100000,
     "scope": "account_exact"
   },
   "d1": {
-    "rowsReadToday": 561,
+    "rowsReadToday": 0,
     "rowsReadLimit": 5000000,
-    "rowsWrittenToday": 4,
+    "rowsWrittenToday": 0,
     "rowsWrittenLimit": 100000,
     "storageBytes": 958464,
     "storageLimitBytes": 5368709120,
@@ -136,13 +136,11 @@
   "r2": {
     "storageBytes": 142088751,
     "storageLimitBytes": 10737418240,
-    "classAOperations": null,
-    "classBOperations": null,
+    "classAOperations": 0,
+    "classBOperations": 0,
     "classALimit": 1000000,
     "classBLimit": 10000000,
     "scope": "account_exact"
   },
-  "errors": [
-    "r2_unclassified_operations:13:getbucketsippyconfiguration,getbucketnotificationconfiguration"
-  ]
+  "errors": []
 }
