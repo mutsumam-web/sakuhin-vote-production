@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "platform-usage-monitor",
-  "collectedAt": "2026-12-31T19:56:22.910Z",
+  "collectedAt": "2027-01-01T07:06:24.959Z",
   "exact": true,
   "repositoriesComplete": true,
   "repositories": [
@@ -9,34 +9,22 @@
       "repository": "mutsumam-web/aims-investment-system",
       "private": true,
       "archived": false,
-      "minutes": 1003
+      "minutes": 0
     },
     {
-      "repository": "mutsumam-web/sakuhin-vote-production",
-      "private": false,
+      "repository": "mutsumam-web/aims-live-observation-ledger",
+      "private": true,
       "archived": false,
-      "minutes": 210
+      "minutes": 0
     },
     {
       "repository": "mutsumam-web/aims-live-stage-a-release",
       "private": true,
       "archived": false,
-      "minutes": 167
-    },
-    {
-      "repository": "mutsumam-web/sakuhin-vote-system",
-      "private": true,
-      "archived": false,
-      "minutes": 91
+      "minutes": 0
     },
     {
       "repository": "mutsumam-web/aims-owner-eur-research",
-      "private": true,
-      "archived": false,
-      "minutes": 72
-    },
-    {
-      "repository": "mutsumam-web/aims-live-observation-ledger",
       "private": true,
       "archived": false,
       "minutes": 0
@@ -68,6 +56,18 @@
     {
       "repository": "mutsumam-web/sakuhin-vote-cyber",
       "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-production",
+      "private": false,
+      "archived": false,
+      "minutes": 0
+    },
+    {
+      "repository": "mutsumam-web/sakuhin-vote-system",
+      "private": true,
       "archived": false,
       "minutes": 0
     },
